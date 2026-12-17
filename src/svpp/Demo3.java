@@ -1,0 +1,14 @@
+package svpp;
+
+public class Demo3 {
+	static int display(int a,int b) {
+		int sum=a+b;
+		return sum;
+	}
+	public static void main(String[] args) {
+		int f =display(10,10);
+		System.out.println(f);
+	}
+	
+
+}
