@@ -3,13 +3,13 @@ package svpp;
 
 
 
-class A {
+class P {
 	int num=100;
 	void display() {
 		System.out.println("parent class");
 	}
 }
-class B extends A{
+class Chi extends P{
 	int num=200;
 	void show () {
 		System.out.println(super.num);
@@ -19,7 +19,7 @@ class B extends A{
  public class The_concept_of_parent_and_childclass {
 	 
 	public static void main(String[] args) {
-		B b= new B();
+		Chi b= new Chi ();
 		b.show();
 	}
 
